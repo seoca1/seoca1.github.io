@@ -1,0 +1,27 @@
++++
+title = "일일 뉴스 브리핑 — 2026-11-29"
+date = 2026-11-29
+draft = false
+description = "뉴스레터에서 수집한 6건의 기사 요약"
+categories = ["News"]
+tags = ["news", "daily", "briefing"]
+level = "Daily"
+type = "News Digest"
++++
+
+# 📰 일일 뉴스 브리핑 — 2026-11-29
+
+총 **6**건의 주요 기사입니다.
+
+## Washington Post
+
+- [Billed as US99¢/four weeks for the first six months, then US$9/four weeks. Pricing subject to change. Cancel anytime. →](https://links.washingtonpost.com/s/c/C5iIO5NxhdjDrqOc5DXF6uXQIWOt4YQByG-Iia2JZDP54skAh_l43xk0AB4OaIEbaMhDNMVhTD1SXi5NqD7eSlyJW_KroaZDJyJF9eNuvaysSA7bEzNT591tF2JJcduVEpLnhRHsCTc5WrieOlnLYfsg3Po6B_exeFW2qn66ThfVRrEs2Vqawq1pN_TBcwJ2DjG4NOXOHGO8th5WNL_IPMr5eNzjtDdkzlnbGNY98z5bg-L-66dlmvCW0vLiPMrDI64gsLRGZ512YIMk0fiPi7-rgqmxAWOcyuhgwcJfKFONWA_T8gSPkXZ8I0f-UbGdMOwzzsU5JckEzlyFUoQizyhe-YgKoVp4TxFAnvMB-aa643maee3Al90x4yOqKWhB0w-IsJvBT93bRxs1cMQp-y8Knulc3u9jbJH_2UE4DvPK7nB-b3pnA5T7t6J__oaWKPkEAuSOkRyNK_Uzqb0ENby27ZfO7AP_bKJYgGPLVwQHlnRG3WOxIju7Np904IT9rY_ezhEuLXPxaeJACNY4cMGcIZimWKbDicvkcDn9lsJcXL3hQf6O7LsnmENQSwejiovp15y03RTr0hOZwHe-VymMgjEfJwypRCs/t1n3uAEJqDnmhxN6GoruUkZU_yR66jTG/27)
+- [READ ONLINE](https://links.washingtonpost.com/s/vb/5zei8m2KAH1PJ35mJMpO5Wq0j7wddF4k3e8nL0KzuolkDAlsXu__tcR7DsnpzBW4cCF-PzvJCIw-6e1TCKU37NCtiI8i4dAwCoeeG2qLNX9yNcXlvzbmEbi2uGcX-CHBZJ9zxKLzEraRcJ2ZT0dEIpYPrRZqJm-q2Qme2g/fz219r_3gY63wqIPP8Lw4Q-a_kJQXZwL/27)
+- [## How a six-pack of beer landed an Alaska bush pilot before the Supreme Court](https://links.washingtonpost.com/a/sc/jZUgxamB4ggiFMBiREKw-Be_uupja5AocYGLSAa0z8K5_n5K3oshSsCOQlYGXt2xYaNXzP_kOR07_Zz6-0T32DCHLXrkJ3LmaKgMicFl9YryHVfeq78tSSK7S5Nj1O-cqlEvMT2uUNt91gqzGoRHh8zuqZe0RIwXzkiiijhV09hJAWGsXmZRMq4rsemPstZldRHFuEBpZy3FR4AjHZzKqpgZkobFse0tQp4mlYfd6BytHvZpmfmD4Q69GjK8-0SUWIVvat9QqYrHM7wL2gnsHZnH1eHzsQfxMlEQpIgWzpAxRZ3G3b8lwj6GepyCflVQZ7JovGo00o8SGa8JETQmqTcualk443uBlU9g-HcN2ejt01CiUmxBvA_fhX_pI0GX5U3jxHQqAlY7p2A-sMx3kOyNwObEKhbLfbO-x_zycg_c_RL_-3r8qdrDYUDAns7CdemETKy7PB98QE-Z9kIsXbM-LEw1rFhDkZagG_ETAgSu4MhD1DOg93HKdYIMdpaJbXbGvbwu3I7fGIaGdKTzKDw1lA/6ZI0veAp_DycjXeSINu_XLoTLpmh2DaJ/27)
+- [## Botched air base plot shows Iran’s ambitions and limits in hitting U.S. targets](https://links.washingtonpost.com/a/sc/vw0Jme14dFfxxYWnZMVOaF7wPOnpkKirmMnWdyMmj7Fjl98Awq7K3HEkOboqF0DVXcBJjXbwyYxqj9uv7LBr5Eh4DkMptYOC22e3kdnbEpJ_z3smc3cZqj9eP1aLY1YDAPdypzRBHIj4WlS7FnjEqgVCdUM8AHJmMQV88KjTcGOmEWrUldtK0CsfSQIKMeg3-NDvtU-wB_P2QX678MnlwcSriFLSRHMru2UJbXqM_bB8M_YyTZj1MSDPEZeab7dKT0i40dQ5indyljMIWYgdleZ-9NDHmcMxIMVCC9ogTuaDmFtbqahJWY96CpJo0NsfKURxkqf_GvTtRzLqCijLKloY2dWZvdS1f1GLFbpynbJcurvQy9lrv6IVRdgpl5FPCq1AkV2pmHIyPzbsfQnKn5CMw8dICUsrUYvpzgNQhF-bSiD8mKfN-ohdzBplEkhzFqSyn_6Et8gzECF0NUPjQN7otkQe8flzKDe-LSZY4NBhaEOAZZ9za3WDVj51P5_xkpC-qnSt9JYuR_G7Uy6ASzUNF8AN01o/r5tsUe1jwh_ZJhahOtgKL8FxiFVHU30y/27)
+- [## Buck vs. Aikman poses a question: Do broadcasters have to like each other?](https://links.washingtonpost.com/a/sc/QrlikQe6EkKhs98zRc255tmIYac3VllUX3c3Flhx4qQrOf-PQGNi9t2xl1CEKJkvX_hCbc0qamqfdWXSi7Q-G9bBrDnjTo-Uoq9-fFBJs2QEhqJy-qU0tPUXpa-wQv2MnYdC_LGZg2JAOwzIx3uLUWzrUI2k3dyn4ghLu5xQCJrQqdf-gC132P1gtZoL-f-B203_wOUAt0WJEyVoBw7g6bxduVxfaAYXzKfj-t9PaJPddyCVQH8b7oXqYD90mORzBM_TQ6zoUzDXh5Qy42yd54ztTjRy4J1bwCvQB5qXIr8EsZvQsLbR6TiFkoiExdD3C0ouQyDiQcDrfJGcjh3oODp9DUrGI64fywi0KcF-6KUXDeKZCv-qauwI3Iz3F8_p8Ofl2J6OseBpwxTJUl2SuMavZgj4wChNFEBnQqA3F94wxKR5dzEkA4yb0RhqoE69gLURSqfy_6hlhismfp0j7zRGjo_1zUO4Jz7SAPQjv2I_jpl9pmWk6VMl-Z3Gue7Po1gE7k7VHp5PiUCkXDua/xnltfisAukulDzx7owGFTqjaQ00nTJOy/27)
+- [## Florida voted to cut property taxes. Cities are already feeling the pain.](https://links.washingtonpost.com/a/sc/WapVFBwufs3SE6Ks7AimozSbeU9skaMrQa_G-YdDQoEuSJANeaVbONr6xXTovC8iI4vgvCdcDQAD6zqKurkYXXrHD4CGCfRf8ls0yMYE52qoZM-yMCX_rwz3vaojrTW28aBfTIZgFjdTOCO1KJRFOjQTm6A_CtS8yhQKsqR6-IQ2mN5nMXQjfGV5Kxrj3YhU989hDm9_Sod0VzzlEK3KQm1KjnYk58TykpUosj3lQPSDjWue_UIZc3fpOLuAppdbL_pSGZZpVg0ACi3b8ossqSh4R9PUXxa-BfSKpHCiySZayYCtS5OuXDwVLIkU4Jeh9KsK5zHnwjzkOminvBxBRBSNfXwpXzacuOCYCd)
+
+---
+
+*OpenClaw 뉴스 수집 시스템이 자동 생성한 일일 브리핑입니다.*
