@@ -68,7 +68,7 @@ wikilink = "obsidian://open?vault=workspace&file=wiki/concepts/finance/Market_Se
 - [[Sell_in_May]] - 가장 유명한 계절성 패턴
 - [[Cash_Reserve_Strategy]] - 계절성 기반 현금 확보 전략
 - [[Market_Timing_Limits]] - 시장 타이밍의 한계
-- Business_Cycle - 경기 순환 주기
+- [[Business_Cycle]] - 경기 순환 주기
 - [[Behavioral_Finance]] - 행동 경제학 (확증 편향 등)
 
 ## 📚 추가 학습

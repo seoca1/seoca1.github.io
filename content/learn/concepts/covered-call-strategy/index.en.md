@@ -128,8 +128,8 @@ wikilink = "obsidian://open?vault=workspace&file=wiki/concepts/finance/Covered_C
 
 - [[Diversification_Strategy]] - 분산 투자 원칙
 - [[Volatility_Management]] - 변동성 관리 전략
-- Income_Investing - 소득형 투자
-- Options_Trading - 옵션 거래 기초
+- [[Income_Investing]] - 소득형 투자
+- [[Options_Trading]] - 옵션 거래 기초
 
 ## 📚 추가 학습 자료
 

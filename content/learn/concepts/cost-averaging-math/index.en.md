@@ -173,8 +173,8 @@ f(E[x]) ≤ E[f(x)] for convex f
 - [[Lump_Sum_vs_DCA]] - 일시 vs 분할
 - [[Compounding_Magic]] - 복리 효과
 - [[Volatility_Management]] - 변동성 관리
-- Mean_Reversion - 평균 회귀
-- Weighted_Average - 가중 평균 통계
+- [[Mean_Reversion]] - 평균 회귀
+- [[Weighted_Average]] - 가중 평균 통계
 
 ## 📚 추가 학습
 

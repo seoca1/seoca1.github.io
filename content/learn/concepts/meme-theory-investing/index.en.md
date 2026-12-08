@@ -127,8 +127,8 @@ wikilink = "obsidian://open?vault=workspace&file=wiki/concepts/finance/Meme_Theo
 - [[Cash_Reserve_Strategy]] - "현금 보유" 밈
 - [[Market_Timing_Limits]] - "타이밍" 밈의 한계
 - [[Behavioral_Finance]] - 행동 경제학
-- Loss_Aversion - 손실 회피 편향
-- FOMO_Investing - FOMO 심리
+- [[Loss_Aversion]] - 손실 회피 편향
+- [[FOMO_Investing]] - FOMO 심리
 
 ## 📚 인용 & 출처
 

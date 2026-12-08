@@ -137,8 +137,8 @@ wikilink = "obsidian://open?vault=workspace&file=wiki/concepts/finance/Permanent
 - [[Modern_Permanent_Portfolio]] - 비트코인/스테이블코인 통합
 - [[Rebalancing_Strategy]] - 리밸런싱 전략
 - [[Asset_Allocation_Principles]] - 자산배분 원칙
-- All_Weather_Portfolio - 올웨더 포트폴리오 (Ray Dalio)
-- Risk_Parity - 리스크 패리티 전략
+- [[All_Weather_Portfolio]] - 올웨더 포트폴리오 (Ray Dalio)
+- [[Risk_Parity]] - 리스크 패리티 전략
 
 ## 💡 핵심 격언
 

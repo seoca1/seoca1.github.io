@@ -80,8 +80,8 @@ wikilink = "obsidian://open?vault=workspace&file=wiki/concepts/finance/Sell_in_M
 
 - [[Market_Seasonality]] - 시장 계절성 전반
 - [[Cash_Reserve_Strategy]] - 현금 확보 전략
-- January_Effect - 1월 효과 (반대 패턴)
-- Santa_Rally - 산타 랠리 (겨울 강세)
+- [[January_Effect]] - 1월 효과 (반대 패턴)
+- [[Santa_Rally]] - 산타 랠리 (겨울 강세)
 - [[Behavioral_Finance]] - 휴가 시즌 심리 효과
 
 ## 📚 추가 학습

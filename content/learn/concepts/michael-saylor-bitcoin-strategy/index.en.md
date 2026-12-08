@@ -102,7 +102,7 @@ wikilink = "obsidian://open?vault=workspace&file=wiki/concepts/finance/Michael_S
 - [[Bitcoin_Investment_Risks]] - 비트코인 투자 리스크
 - [[Stablecoin_Fundamentals]] - 스테이블 코인
 - [[Asset_Allocation_Principles]] - 자산배분 원칙
-- Inflation_Hedge - 인플레이션 헷지 전략
+- [[Inflation_Hedge]] - 인플레이션 헷지 전략
 
 ## 📚 추가 학습
 

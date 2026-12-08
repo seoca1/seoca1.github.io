@@ -113,10 +113,10 @@ wikilink = "obsidian://open?vault=workspace&file=wiki/concepts/finance/Market_Ti
 
 - [[Market_Seasonality]] - 시장 계절성 (예측의 기초)
 - [[Cash_Reserve_Strategy]] - 현금 확보 전략 (부분적 타이밍)
-- Efficient_Market_Hypothesis - 효율적 시장 가설
+- [[Efficient_Market_Hypothesis]] - 효율적 시장 가설
 - [[Behavioral_Finance]] - 행동 경제학
 - [[Dollar_Cost_Averaging]] - 정액 적립식
-- Asset_Allocation - 자산 배분 원칙
+- [[Asset_Allocation]] - 자산 배분 원칙
 
 ## 📚 핵심 격언
 

@@ -140,7 +140,7 @@ wikilink = "obsidian://open?vault=workspace&file=wiki/concepts/finance/Stablecoi
 - [[Bitcoin_Investment_Risks]] - 암호화폐 리스크
 - [[Asset_Allocation_Principles]] - 현금 자산의 새로운 형태
 - [[Multi_Currency_Diversification]] - 다통화 분산
-- DeFi_Overview - 탈중앙화 금융
+- [[DeFi_Overview]] - 탈중앙화 금융
 
 ## 📚 추가 학습
 

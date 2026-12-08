@@ -83,8 +83,8 @@ wikilink = "obsidian://open?vault=workspace&file=wiki/concepts/finance/Cash_Rese
 
 - [[Market_Seasonality]] - 시장 계절성 (예측의 기초)
 - [[Sell_in_May]] - 5-10월 현금화 전략
-- Asset_Allocation - 자산 배분 원칙
-- Risk_Parity - 리스크 기여도 기반 배분
+- [[Asset_Allocation]] - 자산 배분 원칙
+- [[Risk_Parity]] - 리스크 기여도 기반 배분
 - [[Market_Timing_Limits]] - 시장 타이밍의 한계
 - [[Behavioral_Finance]] - 손실 회피, FOMO 등
 

@@ -192,8 +192,8 @@ wikilink = "obsidian://open?vault=workspace&file=wiki/concepts/finance/Rebalanci
 - [[Asset_Allocation_Principles]] - 자산배분
 - [[Modern_Portfolio_Theory]] - MPT 이론
 - [[Dollar_Cost_Averaging]] - DCA 비교
-- Buy_Low_Sell_High - 매매 심리
-- Tax_Loss_Harvesting - 세금 효율화
+- [[Buy_Low_Sell_High]] - 매매 심리
+- [[Tax_Loss_Harvesting]] - 세금 효율화
 
 ## 📚 추가 학습
 

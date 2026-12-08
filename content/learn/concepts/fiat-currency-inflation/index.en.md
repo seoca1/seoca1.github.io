@@ -115,7 +115,7 @@ wikilink = "obsidian://open?vault=workspace&file=wiki/concepts/finance/Fiat_Curr
 - [[Meme_Theory_Investing]] - "Cash is trash" 밈
 - [[Asset_Allocation_Principles]] - 자산배분
 - [[Multi_Currency_Diversification]] - 다통화 분산
-- Inflation_Hedge - 인플레이션 헷지 전략
+- [[Inflation_Hedge]] - 인플레이션 헷지 전략
 - [[Bitcoin_Investment_Risks]] - 비트코인 헷지 논란
 
 ## 💡 실전 적용

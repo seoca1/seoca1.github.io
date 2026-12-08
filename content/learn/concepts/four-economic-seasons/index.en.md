@@ -175,7 +175,7 @@ wikilink = "obsidian://open?vault=workspace&file=wiki/concepts/finance/Four_Econ
 - [[Permanent_Portfolio]] - 4계절 대응 포트폴리오
 - [[Harry_Browne_Fail_Safe]] - Browne의 4계절 모델
 - [[Modern_Permanent_Portfolio]] - 비트코인/스테이블코인 추가
-- Business_Cycle - 경기 순환 주기
+- [[Business_Cycle]] - 경기 순환 주기
 - [[Market_Seasonality]] - 시간 기반 패턴
 - [[Asset_Allocation_Principles]] - 자산배분 원칙
 

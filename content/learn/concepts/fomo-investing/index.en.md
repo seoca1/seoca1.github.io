@@ -1,0 +1,14 @@
++++
+title = "FOMO_Investing"
+date = 2026-12-08
+draft = false
+description = "FOMO_Investing -  learners"
+categories = []
+tags = []
+level = ""
+type = ""
+wikilink = "obsidian://open?vault=workspace&file=wiki/concepts/finance/FOMO_Investing.md"
++++
+# FOMO_Investing
+
+> stub — 추후 작성 예정

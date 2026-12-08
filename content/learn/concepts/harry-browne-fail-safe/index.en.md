@@ -127,9 +127,9 @@ wikilink = "obsidian://open?vault=workspace&file=wiki/concepts/finance/Harry_Bro
 
 - [[Permanent_Portfolio]] - Browne의 영구 포트폴리오
 - [[Four_Economic_Seasons]] - 4가지 경제 상황 분류
-- Gold_Investment_Thesis - 금 투자 논리
-- Libertarian_Investment_Philosophy - 리버태리언 투자 철학
-- Fail_Safe_Strategies - 안전 우선 전략
+- [[Gold_Investment_Thesis]] - 금 투자 논리
+- [[Libertarian_Investment_Philosophy]] - 리버태리언 투자 철학
+- [[Fail_Safe_Strategies]] - 안전 우선 전략
 - [[2026-06-16_Permanent_Portfolio|관련 블로그 글]]
 
 ## 💡 Browne의 인용
