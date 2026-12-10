@@ -264,6 +264,32 @@ def _looks_english(text: str) -> bool:
     return en > ko
 
 
+def is_stub_content(body: str) -> bool:
+    """본문이 스텁(임시 자리표시자)인지 판별.
+    
+    패턴: 줄 시작이 '> stub' 또는 '> STUB' 등으로 시작하고
+    '작성 예정', 'TODO', '작성중', '준비중' 등 미완성 표식이 포함된 경우.
+    """
+    # 각 줄을 검사: '> stub' 또는 '> STUB'로 시작하는 라인이 있고
+    # 그 라인에 미완성 키워드가 포함되어 있으면 스텁으로 간주
+    stub_keywords = [
+        "작성 예정", "작성중", "준비중", "추후 작성", "미작성",
+        "todo", "tbd", "placeholder", "wip", "작성 예정"
+    ]
+    for line in body.splitlines():
+        stripped = line.strip()
+        # blockquote 형태의 스텁 마커 체크
+        if re.match(r"^>\s*stub\b", stripped, re.IGNORECASE):
+            # 같은 줄에 미완성 키워드가 있으면 스텁 확정
+            lower = stripped.lower()
+            if any(kw in lower for kw in stub_keywords):
+                return True
+            # 키워드 없어도 '> stub' 단독 라인이면 스텁으로 간주 (관대한 판별)
+            if len(stripped) <= 15:  # "> stub — 추후 작성 예정" 정도 길이
+                return True
+    return False
+
+
 def strip_code_blocks(body: str) -> str:
     """코드블록(```) 내부를 제거.
 
@@ -490,8 +516,12 @@ def _check_korean_learner_note(body: str, asset_type: str) -> tuple[Issue, int]:
             int(CHECK_WEIGHTS["korean_learner_note"] * 0.4))
 
 
-def _check_word_count(body: str, asset_type: str, lang: Optional[str], asset_path: Path) -> tuple[Issue, int, int]:
-    """4. 본문 단어 수. ko_summary 는 200+ 권장, full 은 500+ 권장, index 는 50+."""
+def _check_word_count(body: str, asset_type: str, lang: Optional[str], asset_path: Path, is_stub: bool = False) -> tuple[Issue, int, int]:
+    """4. 본문 단어 수. ko_summary 는 200+ 권장, full 은 500+ 권장, index 는 50+.
+    
+    스텁 문서인 경우 최소 단어 수 미달 시 FAIL 대신 WARN 반환 (exit code 1 방지).
+    스텁이 나중에 실제 내용으로 채워지면 자동으로 정상 검증으로 돌아옴.
+    """
     words = count_words(body, lang)
     if asset_type == "section_index":
         threshold_warn, threshold_fail = 30, 15
@@ -513,6 +543,11 @@ def _check_word_count(body: str, asset_type: str, lang: Optional[str], asset_pat
     if words >= threshold_fail:
         return (Issue("word_count", "WARN",
                       f"{words} 단어 (권장 ≥ {threshold_warn}, 최소 ≥ {threshold_fail})"),
+                int(CHECK_WEIGHTS["word_count"] * 0.6), words)
+    # 최소 미달: 스텁이면 WARN, 아니면 FAIL
+    if is_stub:
+        return (Issue("word_count", "WARN",
+                      f"{words} 단어 (최소 {threshold_fail} 미만) — 스텁 문서로 WARN 처리"),
                 int(CHECK_WEIGHTS["word_count"] * 0.6), words)
     return (Issue("word_count", "FAIL",
                   f"{words} 단어 (최소 {threshold_fail} 미만)"),
@@ -634,6 +669,9 @@ def validate_asset(md_path: Path, wiki_idx: dict, use_color: bool = True) -> Ass
     fm, body = parse_frontmatter(text)
     asset_type = classify_asset(md_path, fm)
     lang = detect_language(fm, md_path)
+    
+    # 스텁 문서 판별 (본문 기반 — 경로/파일명 하드코딩 금지)
+    is_stub = is_stub_content(body)
 
     result = AssetResult(
         path=str(md_path),
@@ -653,7 +691,7 @@ def validate_asset(md_path: Path, wiki_idx: dict, use_color: bool = True) -> Ass
     result.wikilink_count = n_wikilinks
     issue, pts = _check_korean_learner_note(body, asset_type)
     checks.append((issue, pts))
-    issue, pts, words = _check_word_count(body, asset_type, lang, md_path)
+    issue, pts, words = _check_word_count(body, asset_type, lang, md_path, is_stub)
     checks.append((issue, pts))
     result.word_count = words
     issue, pts, n_tables = _check_table_alignment(body)
