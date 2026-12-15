@@ -1,6 +1,6 @@
 +++
 title = "January_Effect"
-date = 2026-12-14
+date = 2026-12-15
 draft = false
 description = "January_Effect -  learners"
 categories = []
