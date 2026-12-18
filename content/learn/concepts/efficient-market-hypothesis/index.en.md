@@ -1,6 +1,6 @@
 +++
 title = "Efficient_Market_Hypothesis"
-date = 2026-12-17
+date = 2026-12-18
 draft = false
 description = "Efficient_Market_Hypothesis -  learners"
 categories = []

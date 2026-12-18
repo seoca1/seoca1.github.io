@@ -1,6 +1,6 @@
 +++
 title = "Loss_Aversion"
-date = 2026-12-17
+date = 2026-12-18
 draft = false
 description = "Loss_Aversion -  learners"
 categories = []
