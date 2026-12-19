@@ -1,0 +1,74 @@
+{
+  "generated_at": "2026-12-18T20:07:18",
+  "workspace": "/Users/emilio/projects/multilingual-blog",
+  "hugo_root": "/Users/emilio/projects/multilingual-blog/content",
+  "asset_count": 1,
+  "summary": {
+    "pass": 0,
+    "warn": 1,
+    "fail": 0,
+    "avg_score": 80.0,
+    "max_score": 100
+  },
+  "assets": [
+    {
+      "path": "/Users/emilio/projects/multilingual-blog/content/learn/ko/news/daily-2026-12-17/index.md",
+      "rel_path": "learn/ko/news/daily-2026-12-17/index.md",
+      "asset_type": "full",
+      "language": null,
+      "issues": [
+        {
+          "check": "frontmatter",
+          "status": "WARN",
+          "message": "일부 필드 결여: wikilink"
+        },
+        {
+          "check": "wikilink_fm",
+          "status": "WARN",
+          "message": "wikilink 필드 없음"
+        },
+        {
+          "check": "wikilink_body",
+          "status": "PASS",
+          "message": "본문 wikilink 없음 (정상)"
+        },
+        {
+          "check": "korean_learner_note",
+          "status": "PASS",
+          "message": "패턴 매칭: ##\\s*📌\\s*한국어 학습자를 위한 요약"
+        },
+        {
+          "check": "word_count",
+          "status": "WARN",
+          "message": "113 단어 (권장 ≥ 400, 최소 ≥ 100)"
+        },
+        {
+          "check": "table_alignment",
+          "status": "PASS",
+          "message": "표 없음 (해당없음)"
+        },
+        {
+          "check": "korean_summary_callout",
+          "status": "PASS",
+          "message": "패턴 매칭: ^>\\s*\\*\\*한국어 요약"
+        },
+        {
+          "check": "relative_links",
+          "status": "PASS",
+          "message": "상대 링크 없음"
+        },
+        {
+          "check": "language_tag",
+          "status": "PASS",
+          "message": "language 필드 없음 (영문 기본)"
+        }
+      ],
+      "score": 80,
+      "max_score": 100,
+      "status": "WARN",
+      "word_count": 113,
+      "table_count": 0,
+      "wikilink_count": 0
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 +++
 title = "Options_Trading"
-date = 2026-12-18
+date = 2026-12-19
 draft = false
 description = "Options_Trading -  learners"
 categories = []
