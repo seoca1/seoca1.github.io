@@ -1,6 +1,6 @@
 +++
 title = "FOMO_Investing"
-date = 2026-12-22
+date = 2026-12-23
 draft = false
 description = "FOMO_Investing -  learners"
 categories = []

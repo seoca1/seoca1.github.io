@@ -1,6 +1,6 @@
 +++
 title = "Weighted_Average"
-date = 2026-12-22
+date = 2026-12-23
 draft = false
 description = "Weighted_Average -  learners"
 categories = []
