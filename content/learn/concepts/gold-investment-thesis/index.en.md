@@ -1,6 +1,6 @@
 +++
 title = "Gold_Investment_Thesis"
-date = 2026-12-23
+date = 2026-12-24
 draft = false
 description = "Gold_Investment_Thesis -  learners"
 categories = []
