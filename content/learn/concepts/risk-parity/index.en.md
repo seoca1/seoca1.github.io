@@ -1,6 +1,6 @@
 +++
 title = "Risk_Parity"
-date = 2026-12-25
+date = 2026-12-26
 draft = false
 description = "Risk_Parity -  learners"
 categories = []

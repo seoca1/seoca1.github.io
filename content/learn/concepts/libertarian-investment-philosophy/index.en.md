@@ -1,6 +1,6 @@
 +++
 title = "Libertarian_Investment_Philosophy"
-date = 2026-12-25
+date = 2026-12-26
 draft = false
 description = "Libertarian_Investment_Philosophy -  learners"
 categories = []
